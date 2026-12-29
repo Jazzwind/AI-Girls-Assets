@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+/本地归档/
+/03 参考视频/
+*.zip
